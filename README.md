@@ -1,3 +1,5 @@
+# Techical Guidance for MOMVOICE Hareware Development
+
 The main chip of MOMVOICE hardware is **ESP32-S3-WROOM-1** produced by ESPRESSIF. For further development of functions such as Bluetooth streaming and local SD card playback, there are some recommendations as follow:
 
 ### A. ESP-IDF + ESP-ADF
